@@ -1,0 +1,49 @@
+{
+  "architecture": [
+    {
+      "id": 1,
+      "name": "Fallingwater",
+      "architect": "Frank Lloyd Wright",
+      "year": 1939,
+      "location": "Pennsylvania, USA",
+      "style": "Organic Architecture",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fallingwater.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Sydney Opera House",
+      "architect": "Jørn Utzon",
+      "year": 1973,
+      "location": "Sydney, Australia",
+      "style": "Expressionist",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sydney_Opera_House_Sails.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Taj Mahal",
+      "architect": "Ustad Ahmad Lahauri",
+      "year": 1653,
+      "location": "Agra, India",
+      "style": "Mughal Architecture",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Burj Khalifa",
+      "architect": "Adrian Smith",
+      "year": 2010,
+      "location": "Dubai, UAE",
+      "style": "Neo-futurism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Burj_Khalifa.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Colosseum",
+      "architect": "Unknown",
+      "year": 80,
+      "location": "Rome, Italy",
+      "style": "Ancient Roman Architecture",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg"
+    }
+  ]
+}
